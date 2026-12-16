@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo>
+  <registro id="luke">
+    <nombre>Luke Skywalker</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Granjero de Tatooine que se convierte en Jedi.</descripcion>
+    <relacionados>leia,vader,yoda</relacionados>
+    <imagen></imagen>
+    <credito>Foto: William Tung from USA. Licencia: CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:SWCA_-_Luke_Skywalker_(16580421784).jpg</credito>
+  </registro>
+  <registro id="leia">
+    <nombre>Leia Organa</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Princesa de Alderaan y líder de la Rebelión.</descripcion>
+    <relacionados>luke,han</relacionados>
+    <imagen></imagen>
+    <credito>Foto: H.C. Williams from Pawtucket, Rhode Island, USA. Licencia: CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Nice_tat,_Princess_Leia.jpg</credito>
+  </registro>
+  <registro id="han">
+    <nombre>Han Solo</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Contrabandista que termina peleando por la Alianza.</descripcion>
+    <relacionados>chewie,halcon</relacionados>
+    <imagen></imagen>
+    <credito>Foto: MediaGamut. Licencia: CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Han_Solo_and_Disney_Trooper_Cosplay_at_Star_Wars_Celebration_2017.jpg</credito>
+  </registro>
+  <registro id="vader">
+    <nombre>Darth Vader</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Lord Sith que antes fue el Jedi Anakin Skywalker.</descripcion>
+    <relacionados>luke,obiwan</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Sam Howzit. Licencia: CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:SWC_6_-_Darth_Vader_Costume_(7865106344).jpg</credito>
+  </registro>
+  <registro id="obiwan">
+    <nombre>Obi-Wan Kenobi</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Maestro Jedi, mentor de Anakin y después de Luke.</descripcion>
+    <relacionados>vader,yoda</relacionados>
+    <imagen></imagen>
+    <credito>Foto: MediaGamut. Licencia: CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Obi-Wan_Kenobi_Cosplay_at_Star_Wars_Celebration_2017.jpg</credito>
+  </registro>
+  <registro id="yoda">
+    <nombre>Yoda</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1980</anio>
+    <descripcion>Gran maestro Jedi que entrena a Luke en Dagobah.</descripcion>
+    <relacionados>luke,obiwan</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Unknown authorUnknown author. Licencia: Public domain. Fuente: https://commons.wikimedia.org/wiki/File:Ikuko_Yoda_1964.jpg</credito>
+  </registro>
+  <registro id="r2">
+    <nombre>R2-D2</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Droide astromecánico que lleva los planos de la Estrella de la Muerte.</descripcion>
+    <relacionados>leia,alax</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Enric. Licencia: CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:208_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_R2-D2,_de_Star_Wars_(1977).jpg</credito>
+  </registro>
+  <registro id="chewie">
+    <nombre>Chewbacca</nombre>
+    <categoria>Personaje</categoria>
+    <anio>1977</anio>
+    <descripcion>Wookiee, copiloto del Halcón Milenario.</descripcion>
+    <relacionados>han,halcon</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Miguel Discart &amp; Kiri Karma. Licencia: CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Comiccon_Brussels_2023_-_Cosplay_of_Chewbacca_2.jpg</credito>
+  </registro>
+  <registro id="ahsoka">
+    <nombre>Ahsoka Tano</nombre>
+    <categoria>Personaje</categoria>
+    <anio>2008</anio>
+    <descripcion>Aprendiz de Anakin presentada en The Clone Wars.</descripcion>
+    <relacionados>vader,obiwan</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Gordon Tarpley from Tampa, USA. Licencia: CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Ahsoka_Tano_costume.jpg</credito>
+  </registro>
+  <registro id="halcon">
+    <nombre>Halcón Milenario</nombre>
+    <categoria>Nave</categoria>
+    <anio>1977</anio>
+    <descripcion>Carguero corelliano modificado de Han Solo.</descripcion>
+    <relacionados>han,chewie</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Mack Male from Edmonton, AB, Canada. Licencia: CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Star_Wars_Identities_(8348847356).jpg</credito>
+  </registro>
+  <registro id="alax">
+    <nombre>Caza Ala-X</nombre>
+    <categoria>Nave</categoria>
+    <anio>1977</anio>
+    <descripcion>Caza estelar de la Alianza Rebelde.</descripcion>
+    <relacionados>luke,r2</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Logan Rickert. Licencia: CC BY 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Iconic_Starfighters_-_Rebel_Alliance_X-wing.jpg</credito>
+  </registro>
+  <registro id="destructor">
+    <nombre>Destructor Estelar</nombre>
+    <categoria>Nave</categoria>
+    <anio>1977</anio>
+    <descripcion>Nave de guerra que simboliza el poder del Imperio.</descripcion>
+    <relacionados>vader,hoth</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Mack Male from Edmonton, AB, Canada. Licencia: CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Star_Wars_Identities_(8347789733).jpg</credito>
+  </registro>
+  <registro id="tatooine">
+    <nombre>Tatooine</nombre>
+    <categoria>Planeta</categoria>
+    <anio>1977</anio>
+    <descripcion>Mundo desértico con dos soles.</descripcion>
+    <relacionados>luke,obiwan</relacionados>
+    <imagen></imagen>
+    <credito>Foto: radwoc. Licencia: CC BY-SA 3.0. Fuente: https://commons.wikimedia.org/wiki/File:Star_Wars_Panorama_at_Matmata_-_panoramio.jpg</credito>
+  </registro>
+  <registro id="hoth">
+    <nombre>Hoth</nombre>
+    <categoria>Planeta</categoria>
+    <anio>1980</anio>
+    <descripcion>Planeta helado donde se oculta una base rebelde.</descripcion>
+    <relacionados>luke,destructor</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Anders Beer Wilse. Licencia: CC0. Fuente: https://commons.wikimedia.org/wiki/File:Bergensbanen_1908v_km300_Finse_no-nb_foto_NF_W_09468_(cropped).jpg</credito>
+  </registro>
+  <registro id="endor">
+    <nombre>Luna de Endor</nombre>
+    <categoria>Planeta</categoria>
+    <anio>1983</anio>
+    <descripcion>Luna boscosa, hogar de los ewoks.</descripcion>
+    <relacionados>leia,han</relacionados>
+    <imagen></imagen>
+    <credito>Foto: Dietmar Rabich. Licencia: CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Californian_Redwoods_--_2019_--_1416.jpg</credito>
+  </registro>
+</catalogo>

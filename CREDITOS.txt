@@ -1,0 +1,4 @@
+destructor: Foto: Mack Male from Edmonton, AB, Canada. Licencia: CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Star_Wars_Identities_(8347789733).jpg
+taza: Foto: Ranjithsiji. Licencia: CC BY-SA 3.0. Fuente: https://commons.wikimedia.org/wiki/File:Mug_Wikipedia_Malayalam.jpg
+poster: Foto: Jet Propulsion Laboratory (JPL) / NASA («Courtesy NASA/JPL-Caltech»). Licencia: Public domain. Fuente: https://commons.wikimedia.org/wiki/File:JPL_Visions_of_the_Future,_Enceladus.jpg
+playera: Foto: Judgefloro. Licencia: CC0. Fuente: https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_05.jpg

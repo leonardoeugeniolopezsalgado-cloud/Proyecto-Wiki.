@@ -1,0 +1,10 @@
+<!ELEMENT catalogo (registro*)>
+<!ELEMENT registro (nombre,categoria,anio,descripcion,relacionados,imagen,credito)>
+<!ATTLIST registro id ID #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT relacionados (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
+<!ELEMENT credito (#PCDATA)>
